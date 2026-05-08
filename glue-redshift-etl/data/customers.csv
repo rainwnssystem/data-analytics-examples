@@ -1,0 +1,16 @@
+customer_id,name,email,age,region,signup_date
+C001,Alice,alice@example.com,29,KR,2022-03-15
+C002,Bob,bob@example.com,34,KR,2022-05-22
+C003,Carol,carol@example.com,28,US,2022-07-08
+C004,David,david@example.com,41,US,2022-09-14
+C005,Eva,eva@example.com,25,JP,2023-01-30
+C006,Frank,frank@example.com,31,JP,2023-02-11
+C007,Grace,grace@example.com,38,SG,2023-04-19
+C008,Henry,henry@example.com,33,SG,2023-06-03
+C009,Irene,irene@example.com,27,KR,2023-07-27
+C010,,unknown@example.com,35,US,2023-08-15
+C011,Jack,jack@example.com,42,US,2023-09-02
+C012,Karen,karen@example.com,30,JP,2023-10-18
+C013,Leo,leo@example.com,36,KR,2023-11-05
+C014,Mia,mia@example.com,24,SG,2023-12-20
+C015,Nathan,nathan@example.com,29,KR,2024-01-09

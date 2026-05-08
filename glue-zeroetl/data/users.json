@@ -1,0 +1,12 @@
+[
+    { "user_id": "USR-001", "name": "alice", "email": "alice@example.com" },
+    { "user_id": "USR-002", "name": "bob", "email": "bob@example.com" },
+    { "user_id": "USR-003", "name": "charlie", "email": "charlie@example.com" },
+    { "user_id": "USR-004", "name": "diana", "email": "diana@example.com" },
+    { "user_id": "USR-005", "name": "eve", "email": "eve@example.com" },
+    { "user_id": "USR-006", "name": "frank", "email": "frank@example.com" },
+    { "user_id": "USR-007", "name": "grace", "email": "grace@example.com" },
+    { "user_id": "USR-008", "name": "henry", "email": "henry@example.com" },
+    { "user_id": "USR-009", "name": "iris", "email": "iris@example.com" },
+    { "user_id": "USR-010", "name": "jack", "email": "jack@example.com" }
+]
