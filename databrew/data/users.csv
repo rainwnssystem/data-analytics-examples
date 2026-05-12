@@ -1,0 +1,11 @@
+user_id,first_name,last_name,email,gender,city,subscription_tier
+U001,Alice,Johnson,alice.johnson@example.com,F,New York,premium
+U002,bob,smith,bob.smith@example.com,M,Los Angeles,basic
+U003,Carol,Williams,carol.williams@example.com,F,Chicago,premium
+U004,David,Brown,david.brown@example.com,M,Houston,standard
+U005,Emma,Jones,emma.jones@example.com,F,Phoenix,basic
+U006,frank,Miller,frank.miller@example.com,M,Philadelphia,premium
+U007,Grace,Davis,grace.davis@example.com,F,San Antonio,standard
+U008,Henry,Wilson,henry.wilson@example.com,M,San Diego,basic
+U009,Isabella,Moore,isabella.moore@example.com,F,Dallas,premium
+U010,james,Taylor,james.taylor@example.com,M,San Jose,standard
